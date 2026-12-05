@@ -1,0 +1,10 @@
+# Entornos virtuales de python 
+venv/
+__pycache__/
+
+# Datos descargados (se regeneran con el pipeline)
+cache/
+data/
+
+# Configuración local del editor
+.vscode/
